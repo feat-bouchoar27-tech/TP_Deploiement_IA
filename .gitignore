@@ -1,0 +1,9 @@
+__pycache__/
+.ipynb_checkpoints/
+tp_data/
+cifar10/
+*.plan
+*.onnx
+*.pt
+modeles/
+.DS_Store
