@@ -89,8 +89,11 @@ travaillent donc sur les mêmes poids et les mêmes images.
 
 ## Principales conclusions
 
-<!-- Remplacer ce bloc par le contenu de resultats/conclusions_readme.md produit par le notebook 05 -->
-*À compléter après la campagne de mesures (le notebook 05 génère ce texte à partir des résultats).*
+- **CPU** : OpenVINO 30,7 img/s contre 20,1 img/s pour TorchScript (× 1,53).
+- **GPU** : TensorRT 1 151,3 img/s contre 917,9 img/s pour TorchScript (× 1,25).
+- **Prédictions** : Top-1 CPU · TorchScript 90 %, CPU · OpenVINO 90 %, GPU · TorchScript 90 %, GPU · TensorRT 90 %; prédictions identiques entre tous les pipelines.
+- **Énergie (GPU, NVML)** : GPU · TorchScript 72,8 mJ/image, GPU · TensorRT 55,8 mJ/image. Énergie CPU : non disponible (RAPL inaccessible sous Colab).
+- **Stabilité** : CV du débit CPU · TorchScript 2,1 %, CPU · OpenVINO 1,7 %, GPU · TorchScript 2,1 %, GPU · TensorRT 2,1 %.
 
 L'analyse détaillée se trouve dans le [rapport technique](rapport/Rapport_TP_Deploiement_IA.pdf) : écarts de
 débit et leur explication, latences, accord des prédictions, énergie, stabilité, compromis et limites.

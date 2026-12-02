@@ -1,0 +1,5 @@
+,CPU · TorchScript,CPU · OpenVINO,GPU · TorchScript,GPU · TensorRT
+CPU · TorchScript,100.0,100.0,100.0,100.0
+CPU · OpenVINO,100.0,100.0,100.0,100.0
+GPU · TorchScript,100.0,100.0,100.0,100.0
+GPU · TensorRT,100.0,100.0,100.0,100.0
